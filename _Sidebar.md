@@ -1,6 +1,6 @@
 ## HappinessCircuit
 * 개요
-* Ground Rule
+* [Ground Rule](https://github.com/boostcampwm-2022/WEB26/wiki/Ground-Rule)
 
 ## 문서
 <details>
