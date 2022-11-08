@@ -1,8 +1,8 @@
-## HappinessCircuit
+### HappinessCircuit
 * 개요
 * [Ground Rule](https://github.com/boostcampwm-2022/WEB26/wiki/Ground-Rule)
 
-## 문서
+### 문서
 <details>
 <summary>데일리 스크럼</summary>
 
