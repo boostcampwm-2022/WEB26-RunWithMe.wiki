@@ -3,7 +3,7 @@
 1. React + 전역 상태관리 (최건)
 2. DB : Redis vs RDMS vs NoSQL (정석준)
 3. API : REST vs GRAPHQL
-4. 배포 : Docker + Kubernetes (장수길)
+4. [배포 : Docker + Kubernetes](https://grape-wednesday-7ca.notion.site/Docker-Kubernetes-Explain-like-I-m-5-542053df29e84feca967cfcf547bfcf1)
 5. ORM : Prisma, TypeORM VS 쿼리
 6. [NginX : proxy, load balancing](https://0101-00010001.notion.site/NginX-7303729791894cb99403fa27ce248a04)
 
