@@ -13,7 +13,6 @@
 
 </details>
 
-### 문서
 <details>
 <summary>주간 회고</summary>
 
