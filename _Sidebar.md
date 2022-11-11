@@ -12,3 +12,11 @@
 * [Day04 Scrum](https://github.com/boostcampwm-2022/WEB26/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
+
+### 문서
+<details>
+<summary>주간 회고</summary>
+
+* [Week 1](https://www.notion.so/8545a2f81bb24ebf989d5ba338928667)
+
+</details>
