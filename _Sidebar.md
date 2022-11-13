@@ -14,34 +14,22 @@
     <details>
         <summary>Daily Scrum</summary>
         <ul>
-            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day01-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day01 Scrum</a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
-            <li><a href=""></a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day01-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day01</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day02</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day03</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day04</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day05-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day05</a></li>
         </ul>
-* [Day01 Scrum](https://github.com/boostcampwm-2022/WEB26/wiki/Day01-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-* [Day02 Scrum](https://github.com/boostcampwm-2022/WEB26/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-* [Day03 Scrum](https://github.com/boostcampwm-2022/WEB26/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-* [Day04 Scrum](https://github.com/boostcampwm-2022/WEB26/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-* [Day05 Scrum](https://github.com/boostcampwm-2022/WEB26/wiki/Day05-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
 <summary>Weekly Review</summary>
-* [Week 1](https://www.notion.so/8545a2f81bb24ebf989d5ba338928667)
-* [Week 2]()
-* [Week 3]()
-* [Week 4]()
-* [Week 5]()
-* [Week 6]()
+    <ul>
+        <li><a href="https://www.notion.so/8545a2f81bb24ebf989d5ba338928667">Week1</a></li>
+    </ul>
 </details>
+
+<h3>🎥 Presentation</h3>
+<ul>
+    <li><a href="">Demo Video</a></li>
+</ul>
