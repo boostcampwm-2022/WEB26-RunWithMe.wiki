@@ -33,3 +33,16 @@
 <ul>
     <li><a href="">Demo Video</a></li>
 </ul>
+
+<h3>⚙️ Sharing Skills</h3>
+<ul>
+    <li><a href="https://github.com/eba469c926044ac6b3c98963d6ea55f8">React + 전역상태관리</a></li>
+    <li><a href="https://grape-wednesday-7ca.notion.site/Docker-Kubernetes-Explain-like-I-m-5-542053df29e84feca967cfcf547bfcf1">Docker + Kubernetes</a></li>
+    <li><a href="https://0101-00010001.notion.site/NginX-7303729791894cb99403fa27ce248a04">NginX</a></li>
+    <li><a href="">ORM</a></li>
+</ul>
+
+<h3>📑 Document</h3>
+<ul>
+    <li><a href="https://docs.google.com/document/d/1ev9_ZezO8dmWo3cJOx80ysc74NqT-k8G6dDWSC7I4U4/edit">Tech Spec</a></li>
+</ul>
