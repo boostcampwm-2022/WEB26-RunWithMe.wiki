@@ -87,6 +87,7 @@
     <li><a href="">ORM</a></li>
     <li><a href="https://grape-wednesday-7ca.notion.site/CI-CD-with-Github-Actions-0e5d255f449846b0be507db6f10c7ac6">CI/CD with github actions</a></li>
     <li><a href="https://seokjun-chung.notion.site/Nest-js-Prisma-79ab51d811b74c459a3659ee7ca538e8">NestJS + Prisma</a></li>
+    <li><a href="https://cgun.notion.site/styled-component-f67512c947734aefab992af9aa95295e">styled-component 튜토리얼</a></li>
 </ul>
 
 <h3>📑 Document</h3>
