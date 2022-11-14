@@ -20,6 +20,13 @@
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day04</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day05-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day05</a></li>
         </ul>
+        <ul>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day06-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day01</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day07-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day02</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day08-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day03</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day09-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day04</a></li>
+            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day010-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day05</a></li>
+        </ul>
 </details>
 
 <details>
