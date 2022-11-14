@@ -47,8 +47,8 @@
     <li><a href="https://grape-wednesday-7ca.notion.site/Docker-Kubernetes-Explain-like-I-m-5-542053df29e84feca967cfcf547bfcf1">Docker + Kubernetes</a></li>
     <li><a href="https://0101-00010001.notion.site/NginX-7303729791894cb99403fa27ce248a04">NginX</a></li>
     <li><a href="">ORM</a></li>
-    <li><a href="">CI/CD</a></li>
-    <li><a href="">NestJS + Prisma</a></li>
+    <li><a href="https://grape-wednesday-7ca.notion.site/CI-CD-with-Github-Actions-0e5d255f449846b0be507db6f10c7ac6">CI/CD with github actions</a></li>
+    <li><a href="https://seokjun-chung.notion.site/Nest-js-Prisma-79ab51d811b74c459a3659ee7ca538e8">NestJS + Prisma</a></li>
 </ul>
 
 <h3>📑 Document</h3>
