@@ -32,7 +32,7 @@
 <details>
 <summary>Weekly Plan</summary>
     <ul>
-        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D---Week-2">Week1</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D---Week-2">Week2</a></li>
     </ul>
 </details>
 
