@@ -29,6 +29,13 @@
     </ul>
 </details>
 
+<details>
+<summary>Weekly Plan</summary>
+    <ul>
+        <li><a href="https://www.notion.so/8545a2f81bb24ebf989d5ba338928667">Week1</a></li>
+    </ul>
+</details>
+
 <h3>🎥 Presentation</h3>
 <ul>
     <li><a href="">Demo Video</a></li>
