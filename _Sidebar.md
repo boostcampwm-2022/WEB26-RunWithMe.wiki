@@ -1,6 +1,6 @@
 <h3>🏠 Home</h3>
 
-<h3> 🎨 proposal </h3>
+<h3> 🎨 Proposal </h3>
     <ul>
         <li><a href="https://www.figma.com/file/obm2LJhSDvJKtvPLbk4XQW/RunWithMe?node-id=71%3A974&t=KB5QXmzha9uzEiHh-0">Figma</a></li>
     </ul>
