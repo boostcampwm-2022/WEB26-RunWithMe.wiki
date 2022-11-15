@@ -45,10 +45,11 @@
     - 월
         - nest + prisma 학습
     - 화
-        - 로그인 학습
-        - mock데이터 생성
+        - JWT 로그인 학습
+        - nestJS guard 학습
     - 수
         - 로그인/회원가입 BE 연동
+        - mock데이터 생성
 - J171
     - 월
         - nest.js (하나도 모름)
