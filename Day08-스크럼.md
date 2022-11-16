@@ -6,6 +6,7 @@
 
 ### 특이 사항
 - 도커 db 못찾음
+- db tool prisma -> typeorm 변경 예정
 
 ### 오늘 할 일
 - J034: auth 모듈 구현, 로그인 회원가입 BE 연동, auth guard
