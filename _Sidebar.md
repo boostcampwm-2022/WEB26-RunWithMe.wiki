@@ -33,21 +33,18 @@
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day07-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day07</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day08-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day08</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day09-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day09</a></li>
-            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day10-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day10</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day11-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day11</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day12-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day12</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day13-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day13</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day14-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day14</a></li>
-            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day15-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day15</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day16-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day16</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day17-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day17</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day18-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day18</a></li>
             <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day19-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day19</a></li>
-            <li><a href="https://github.com/boostcampwm-2022/WEB26/wiki/Day20-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day20</a></li>
         </ul>
 </details>
 
@@ -55,7 +52,7 @@
 <summary>Weekly Review</summary>
     <ul>
         <li><a href="https://www.notion.so/8545a2f81bb24ebf989d5ba338928667">Week1</a></li>
-        <li><a href="">Week2</a></li>
+        <li><a href="https://www.notion.so/2-9dbda6401e434bd5a667babe3832071a">Week2</a></li>
         <li><a href="">Week3</a></li>
         <li><a href="">Week4</a></li>
         <li><a href="">Week5</a></li>
