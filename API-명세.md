@@ -203,7 +203,7 @@ HEADER : content-type multipart/form-data, Authorization: Bearer <accessToken>
 ```json
 {
     "title": "제목",
-    "path": [(1, 1), (2, 2), (3, 3)...],
+    "path": [{lat: 33, lng: 126},{lat: 33, lng: 126},{lat: 33, lng: 126},{lat: 33, lng: 126}],
     "pathLength": 3800,
     "userId": "abcd1234",
     "img" : "data................."
