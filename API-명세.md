@@ -139,7 +139,7 @@ HEADER : Authorization: Bearer <accessToken>
 ```json
 {
     "recruitId": "1",
-    "userId": "myid"
+    "userId": "34", // 변경된 부분: 사용자 id -> DB에서의 id값(PK)
 }                
 ```
 ---
