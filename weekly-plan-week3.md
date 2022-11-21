@@ -1,0 +1,21 @@
+- J034
+    - 아이디 중복 API
+    - mock데이터 생성!!!!!
+    - 모집상세 페이지FE, BE
+    - 코스상세 페이지FE, BE
+- J171
+    - 목데이터 생성 방식 Faker 튜토리얼
+    - 코스 목록 페이지 퍼블리싱
+    - 무한 스크롤 
+    - 검색 API + 필터 API (일정 조율 필요)
+    - 지도화면 캡처
+- J182
+    - class-validator & class-transformer 추가
+    - interceptor 추가
+    - 전체 목록 반환 API? 구현
+    - 검색 API + 필터 API 
+    - 무한 스크롤 
+- J199
+    - 카카오 장소 검색 API 연동
+    - carousel 컴포넌트 구현
+    - 메인 페이지 퍼블리싱 + 기능 구현
