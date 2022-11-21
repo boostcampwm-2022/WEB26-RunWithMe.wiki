@@ -63,11 +63,11 @@
 <details>
 <summary>Weekly Plan</summary>
     <ul>
-        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D---Week-2">Week2</a></li>
-        <li><a href="">Week3</a></li>
-        <li><a href="">Week4</a></li>
-        <li><a href="">Week5</a></li>
-        <li><a href="">Week6</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/weekly-plan--week2">Week2</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/weekly-plan--week3">Week3</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/weekly-plan--week4">Week4</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/weekly-plan--week5">Week5</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/weekly-plan--week6">Week6</a></li>
     </ul>
 </details>
 
