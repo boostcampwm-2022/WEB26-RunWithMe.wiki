@@ -140,10 +140,15 @@
 #### res
 ```
 {
-    title: 달려~달려~,
-    startTime: 2022-11-11,
+    title: "달려~달려~",
+    startTime: 2022-11-11-20:20,
     maxPpl: 5,
-       
+    currentPpl: 3,
+    path: [{lat:123, lng: 123}, ... ],
+    pathLength: 33,
+    pace: 20,
+    hCode: "12345",
+    userId: "pushedrumex",
 }
 ```
 ### 코스 상세 페이지 API
@@ -151,6 +156,14 @@
 #### req
 ---
 #### res
+```
+{
+    title: "~~ 코스입니다.",
+    pathLength: 100,
+    hCode: "12345",
+    userId: "pushedrumex"
+}
+```
 ### 모집 참여 API (참여 버튼 누르면 API)
     
 `POST /recruit/join`
