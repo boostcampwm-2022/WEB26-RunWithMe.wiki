@@ -17,7 +17,7 @@
 - 로그인 성공
 ```json
 {
-    "status": 200,
+    "statusCode": 200,
     "data": {
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
         "userId": "abcd1234",
@@ -29,7 +29,7 @@
 - 로그인 실패
 ```json
 {
-    "status": 401,
+    "statusCode": 401,
     "error": {
         "message": "Your login request has failed",
     }
