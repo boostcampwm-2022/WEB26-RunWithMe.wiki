@@ -171,7 +171,7 @@
             "id": 3,
             "title": "The Vengeance of Fu Manchu",
             "img": "Mauris.png",
-            "path": "[{lat: 0, lng: 0}, {lat: 1, lng: 1}]",
+            "path": "[{"lat": 0, "lng": 0}, {"lat": 1, "lng": 1}]",
             "pathLength": 708,
             "userId": "June1010",
             "hDong": {
