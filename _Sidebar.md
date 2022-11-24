@@ -97,3 +97,13 @@
     <li><a href="https://docs.google.com/document/d/1ev9_ZezO8dmWo3cJOx80ysc74NqT-k8G6dDWSC7I4U4/edit">Tech Spec</a></li>
     <li><a href="https://github.com/boostcampwm-2022/WEB26-RunWithMe/wiki/API-%EB%AA%85%EC%84%B8">Api</a></li>
 </ul>
+
+<h3>🧑‍🏫 Mentoring</h3>
+<ul>
+    <li><a href="https://wonjongoh.notion.site/20221104-web26-5fcb76177caa42478f156c8a52a25977">week1</a></li>
+    <li><a href="https://wonjongoh.notion.site/Week-1-20221110-751e80e59ebd4bb0ac1dda06de69ed00">week2</a></li>
+    <li><a href="https://wonjongoh.notion.site/Week2-20221116-3fbd7a04c4164ee88bdb308d5c7193c1">week3</a></li>
+    <li><a href="https://wonjongoh.notion.site/Week3-20221124-3e1b99fa94ed4b1684147c22a9d39d04">week4</a></li>
+    <li><a href="">week5</a></li>
+    <li><a href="">week6</a></li>
+</ul>
