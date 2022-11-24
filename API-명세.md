@@ -187,6 +187,9 @@
 `GET /recruit/:id`
 
 #### req
+{
+    "userIdx": "34",
+}
 ---
 #### res
 ```json
@@ -208,6 +211,9 @@
 ### 코스 상세 페이지 API
 `GET /course/:id`
 #### req
+{
+    "userIdx": "34",
+}  
 ---
 #### res
 ```
