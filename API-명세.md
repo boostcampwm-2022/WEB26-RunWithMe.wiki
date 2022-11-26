@@ -123,7 +123,7 @@
 ```
 ### 모집 목록 조회/검색/필터 API
 #### req
-`GET /recruit?query=제목입니다&time=3&dist=5&maxLen=3000&minLen=1000&page=1&pageSize=10&title=true&author=true`
+`GET /recruit?query=제목입니다&hour=3&dist=5&maxLen=3000&minLen=1000&page=1&pageSize=10&title=true&author=true`
 
 #### res
 ```json
