@@ -21,7 +21,6 @@
     "data": {
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
         "userId": "abcd1234",
-        "userIdx": 3,
     }
 }
 ```
@@ -30,9 +29,8 @@
 ```json
 {
     "statusCode": 401,
-    "error": {
-          "message": "Your login request has failed"
-     }
+    "error": "Unauthorized",
+    "message": "로그인에 실패했습니다"
 }
 ```
 
@@ -77,7 +75,8 @@
 ```json 
 {
     "statusCode": 400,
-    "message": "Bad Request"
+    "error": "Bad Request",
+    "message": "회원가입에 실패했습니다"
 }
 ```
 
@@ -90,7 +89,9 @@
 ```json
 {
     "statusCode": 200,
-    "exists": true/false
+    "data": {
+        "success": true/false,
+    }
 }
 ```
 
@@ -118,7 +119,7 @@
 ```json
 {
     "statusCode": 401,
-    "error": "UnAuthorized",
+    "error": "Unauthorized",
     "message": "Invalid refresh token"
 }
 ```
@@ -143,8 +144,7 @@
             "course": {
                 "id": 3,
                 "title": "The Vengeance of Fu Manchu",
-                "img": "Mauris.png",
-                "path": "[{lat: 0, lng: 0}, {lat: 1, lng: 1}]",
+                "path": [{lat: 0, lng: 0}, {lat: 1, lng: 1}],
                 "pathLength": 708,
                 "userId": "June1010",
                 "hDong": {
@@ -161,7 +161,8 @@
 
 ### 코스 목록 조회/검색/필터 API
 #### req
-`GET /course?query=제목입니다&dist=5&maxLen=3000&minLen=1000&page=1&pageSize=10&title=true&author=true`
+
+    `GET /course?query=제목입니다&dist=5&maxLen=3000&minLen=1000&page=1&pageSize=10&title=true&author=true`
 ---
 #### res
 ```json
@@ -171,12 +172,11 @@
         {
             "id": 3,
             "title": "The Vengeance of Fu Manchu",
-            "img": "Mauris.png",
-            "path": "[{"lat": 0, "lng": 0}, {"lat": 1, "lng": 1}]",
+            "path": [{"lat": 0, "lng": 0}, {"lat": 1, "lng": 1}],
             "pathLength": 708,
             "userId": "June1010",
             "hDong": {
-                    "name": "잠실동",
+                "name": "잠실동",
             },
             "createdAt": "2022-11-21T08:55:33.171Z"
         }, ...
@@ -192,18 +192,22 @@
 #### res
 ```json
 {
-    "title": "달려~달려~",
-    "startTime": 2022-11-11-20:20,
-    "maxPpl": 5,
-    "currentPpl": 3,
-    "path": [{lat:123, lng: 123}, ... ],
-    "pathLength": 33,
-    "pace": 20,
-    "hDong": {
-        "name": "잠실동"
-    },
-    "userId": "pushedrumex",
-    "isParticipating": true/false,
+    "statusCode": 200,
+    "data": {
+        "title": "달려~달려~",
+        "startTime": "2022-11-21T08:55:33.171Z",
+        "maxPpl": 5,
+        "currentPpl": 3,
+        "path": [{lat:123, lng: 123}, ... ],
+        "pathLength": 33,
+        "pace": 20,
+        "hDong": {
+            "name": "잠실동"
+        },
+        "userId": "pushedrumex",
+        "isParticipating": true/false,
+        "isAuthor": true/false,
+    }
 }
 ```
 ### 코스 상세 페이지 API
@@ -211,14 +215,20 @@
 #### req 
 ---
 #### res
-```
+```json
 {
-    title: "~~ 코스입니다.",
-    pathLength: 100,
-    hDong: {
-        name: "잠실동"
-    },
-    userId: "pushedrumex"
+    "statusCode": 200,
+    "data": {
+        "id": 3,
+        "title": "The Vengeance of Fu Manchu",
+        "path": [{"lat": 0, "lng": 0}, {"lat": 1, "lng": 1}],
+        "pathLength": 708,
+        "userId": "June1010",
+        "hDong": {
+            "name": "잠실동",
+        },
+        "createdAt": "2022-11-21T08:55:33.171Z"
+    }
 }
 ```
 ### 모집 참여 API (참여 버튼 누르면 API)
@@ -228,8 +238,7 @@ HEADER : Authorization: Bearer <accessToken>
 #### req
 ```json
 {
-    "recruitId": "1",
-    "userIdx": "34", // 변경된 부분: 사용자 id -> DB에서의 id값(PK)
+    "recruitId": 1,
 }                
 ```
 ---
@@ -243,9 +252,10 @@ HEADER : Authorization: Bearer <accessToken>
 - 참가 요청 실패시 (참가신청인원 꽉찬경우 & 글이 갑자기 삭제된 경우)
 ```json
 {
-    "status": 409(존재하지 않는 글에 신청) / 423(내가 내꺼 신청, 이미 신청, 마감),
-    "error": "Conflict" / "Locked",
-    "message": Does not exist or has been deleted / "Cannot participate in your own recruitment" / "Maximum cap reached" / "You have already participated"
+    "status": 404(존재하지 않는 글에 신청) / 423(내가 내꺼 신청, 이미 신청, 마감),
+    "error": "Not Found" / "Locked",
+    "message": "존재하지 않는 모집글입니다" / "자신의 모집에 등록할 수 없습니다" / "모집 상한에 도달했습니다" / "이미 참여중인 모집글입니다"
+    }
 }
 ```
 
@@ -256,12 +266,10 @@ HEADER : Authorization: Bearer <accessToken>
 ```json
 {
     "title": "제목입니다",
-    "courseId": "40",
-    "startTime": "2022-11-15 09:00:00",
+    "startTime": "2022-11-15T09:00",
     "maxPpl": 3,
     "pace": 365,
-    "hCode": "1100000000",
-    "authorId": "jagijasin"
+    "courseId": 40,
 }
 ```   
 ---
@@ -277,25 +285,24 @@ HEADER : Authorization: Bearer <accessToken>
 ```    
 - 모집 등록 실패시
 ```json
-// 알아서 해줄거임 참고용
+// interceptor로 가로채서 변환
 {
     "statusCode": 500,
     "error": "Internal server error"
+    "message": "요청에 실패하였습니다. 다시 시도해주세요"
 }
 ```     
     
 ### 코스 등록 API
 `POST /course`
-HEADER : content-type multipart/form-data, Authorization: Bearer <accessToken>
+HEADER : content-type application/json, Authorization: Bearer <accessToken>
 #### req
 ```json
 {
     "title": "제목",
     "path": [{lat: 33, lng: 126},{lat: 33, lng: 126},{lat: 33, lng: 126},{lat: 33, lng: 126}],
     "pathLength": 3800,
-    "userId": "abcd1234",
     "hCode": "1100000000"
-    "img" : "data................."
 }
 ```
 ---
@@ -311,17 +318,16 @@ HEADER : content-type multipart/form-data, Authorization: Bearer <accessToken>
 ```
 - 코스 등록 요청 실패시
 ```json
-// chamgoyong
+// interceptor로 가로채서 변환
 {
     "statusCode": 500,
-    "error": {
-        "message": "Internal server error" 
-    }
+    "error": "Internal server error"
+    "message": "요청에 실패하였습니다. 다시 시도해주세요"
 }
-```
+```   
 
 ### 내 정보 조회 API
-`GET /user/:userId/profile`     
+`GET /user/me`     
 Header : Authorization: Bearer <accessToken>
 #### req
 ---
@@ -331,9 +337,9 @@ Header : Authorization: Bearer <accessToken>
 {
     "statusCode": 200,
     "data": {
-        "userId": "abcd1234",
+        "userId": "June1010"
         "hDong": {
-            "name": 12354,
+            "name": "서울특별시",
         },
         "pace": 380,
     }
@@ -342,17 +348,16 @@ Header : Authorization: Bearer <accessToken>
 
 - 내 정보 조회 요청 실패시
 ```json
-    // chamgoyong
+// interceptor로 가로채서 변환 // 401은 무조건 로그인 페이지로 변환
 {
-    "status": 500,
-    "error": {
-        "message": "Internal server error" 
-    }
+    "statusCode": 401,
+    "error": "Unauthorized"
+    "message": "로그인이 필요한 서비스입니다"
 }
-```
+```   
 
-### 유저 정보 수정 API
-`PATCH /user/:userId/profile`
+### 내 정보 수정 API
+`PATCH /user/me`
 Header : Authorization: Bearer <accessToken>
 #### req
 ```json
@@ -366,27 +371,25 @@ Header : Authorization: Bearer <accessToken>
 - 내 정보 수정 요청 성공시
 ```json
 {
-    "status": 201
+    "statusCode": 201
 }
 ```
 - 내 정보 수정 요청 실패시
 ```json
-    // chamgoyong
 {
-    "status": 500,
-    "error": {
-        "message": "Internal server error" 
-    }
+    "status": 401,
+    "error": "UnAuthorized",
+    "message": "로그인이 필요한 서비스입니다" 
 }
 ```
 
-### 유저 참여 목록 API
-`GET /user/:userId/recruit`
+### 내 참여 목록 API
+`GET /user/me/recruit`
 Header : Authorization: Bearer <accessToken>
 #### req
 ---
 #### res
-- 유저 참여 모집목록 요청 성공시
+- 내 참여 모집목록 요청 성공시
 ```json
 {
     "statusCode": 200,
@@ -397,16 +400,15 @@ Header : Authorization: Bearer <accessToken>
             "startTime": "2022-01-08T18:28:50.000Z",
             "maxPpl": 4,
             "currentPpl": 3,
-            "userId": "June1010",
+            "userId": "모집글작성자",
             "pace": 300,
             "createdAt": "2022-11-21T08:55:33.171Z",
             "course": {
                 "id": 3,
                 "title": "The Vengeance of Fu Manchu",
-                "img": "Mauris.png",
-                "path": "[{lat: 0, lng: 0}, {lat: 1, lng: 1}]",
+                "path": [{lat: 0, lng: 0}, {lat: 1, lng: 1}],
                 "pathLength": 708,
-                "userId": "June1010",
+                "userId": "코스작성자",
                 "hDong": {
                     "name": "잠실동",
                 },
@@ -416,50 +418,46 @@ Header : Authorization: Bearer <accessToken>
     ]
 }
 ```
-- 유저 참여 모집목록 요청 실패시
+- 내 참여 모집목록 요청 실패시
 ```json
-    // chamgoyong
 {
-    "status": 500,
-    "error": {
-        "message": "Internal server error"
-    }
+    "status": 401,
+    "error": "UnAuthorized",
+    "message": "로그인이 필요한 서비스입니다" 
 }
 ```
 
-### 유저 코스 목록 API
-`GET /user/:userId/course`
+### 내 코스 목록 API
+`GET /user/me/course`
 Header : Authorization: Bearer <accessToken>
 #### req
 ---
 #### res
-- 유저 코스 목록 요청 성공시
+- 내 코스 목록 요청 성공시
 ```json
 {
-    "status": 200,
+    "statusCode": 200,
     "data": [
         {
             "id": 3,
             "title": "The Vengeance of Fu Manchu",
-            "img": "Mauris.png",
-            "path": "[{lat: 0, lng: 0}, {lat: 1, lng: 1}]",
+            "path": [{lat: 0, lng: 0}, {lat: 1, lng: 1}],
             "pathLength": 708,
-            "userId": "June1010",
+            "userId": "코스 작성자",
             "hDong": {
-                    "name": "잠실동",
+                "name": "잠실동",
             },
             "createdAt": "2022-11-21T08:55:33.171Z"
         }, ...
     ]
 }
 ```
-- 유저 코스 목록 요청 실패시
+- 내 코스 목록 요청 실패시
 ```json
 {
-    "status": 500,
-    "error": {
-        "message": "Internal server error"
-    }
+    "status": 401,
+    "error": "UnAuthorized",
+    "message": "로그인이 필요한 서비스입니다" 
 }
 ```
                       
