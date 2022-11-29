@@ -30,8 +30,9 @@
 ```json
 {
     "statusCode": 401,
-    "error": "Bad Request",
-    "message": "Your login request has failed"
+    "error": {
+          "message": "Your login request has failed"
+     }
 }
 ```
 
