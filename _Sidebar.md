@@ -90,6 +90,7 @@
     <li><a href="https://www.notion.so/0101-00010001/JWT-2e43b98e0ff44a3e8ed51a33ce9a23d0">JWT</a></li>
     <li><a href="https://cgun.notion.site/Storybook-2fb05c21c5384ec4b457c87fd3fa71dd">Storybook</a></li>
     <li><a href="https://grape-wednesday-7ca.notion.site/Faker-Library-9cbb2eaeb1f3477891e1683d8d602f56">Faker Library</a></li>
+    <li><a href="https://grape-wednesday-7ca.notion.site/CI-with-Github-Actions-6d8a5d874d354721abe7a8e388ea0c4d">CI 최적화하기</a></li>
 </ul>
 
 <h3>📑 Document</h3>
