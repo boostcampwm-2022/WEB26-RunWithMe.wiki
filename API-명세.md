@@ -81,7 +81,7 @@
 ```
 
 ### ID 중복 검사 API
-`GET /check/user/:id`
+`GET /user/:id`
 #### req
 ---
 #### res
@@ -90,7 +90,7 @@
 {
     "statusCode": 200,
     "data": {
-        "success": true/false,
+        "existing": true/false,
     }
 }
 ```
