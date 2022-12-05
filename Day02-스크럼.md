@@ -115,24 +115,27 @@
     - 멘토링 세션 때 여쭤보면 좋지 않을까
 
 ### 코딩스타일
-- ESLint
-    1. 문자열 : ""
-    2. 세미콜론 : 사용
-    3. function foo () 같은줄 : 사용
-    4. Trailing comma : 사용
-    5. Space before function : 사용
-    6. Template String : 사용
-    7. tabWidth : 4 
-    8. import : 사용 (ES6)
-    9. arrow function : 사용
-        - 안되는 경우 : 메서드, 프로토타입, 생성자, addEventListenerCallback
-    10. object curly bracing : 사용
-    11. console statement : 제거
-    12. arrow functions return assign : 비허용
-    13. react prop ordering : 사용
-    14. react prop validation : 필수 아님
-    15. object-shorthand : 사용
-    16. object destructuring : 사용
+- ESLint 설정 합의
+
+```
+1. 문자열 : ""
+2. 세미콜론 : 사용
+3. function foo () 같은줄 : 사용
+4. Trailing comma : 사용
+5. Space before function : 사용
+6. Template String : 사용
+7. tabWidth : 4 
+8. import : 사용 (ES6)
+9. arrow function : 사용
+    - 안되는 경우 : 메서드, 프로토타입, 생성자, addEventListenerCallback
+10. object curly bracing : 사용
+11. console statement : 제거
+12. arrow functions return assign : 비허용
+13. react prop ordering : 사용
+14. react prop validation : 필수 아님
+15. object-shorthand : 사용
+16. object destructuring : 사용
+```
 
 
 ## 내일 일정
