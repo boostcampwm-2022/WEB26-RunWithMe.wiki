@@ -90,7 +90,7 @@
 {
     "statusCode": 200,
     "data": {
-        "existing": true/false,
+        "isExisting": true/false,
     }
 }
 ```
