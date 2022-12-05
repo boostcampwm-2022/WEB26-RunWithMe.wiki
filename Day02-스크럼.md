@@ -116,30 +116,24 @@
 
 ### 코딩스타일
 - ESLint
-    - AirBnB
-    - Google
-    - Standard 
-    
-    1. 문자열 ""
-    2. 세미콜론 필수
-    3. function foo () 같은줄
-    4. Trailing comma 있는걸로
-    5. Space before function 있는걸로
-    6. Template String => OK `${cow}`
+    1. 문자열 : ""
+    2. 세미콜론 : 사용
+    3. function foo () 같은줄 : 사용
+    4. Trailing comma : 사용
+    5. Space before function : 사용
+    6. Template String : 사용
     7. tabWidth : 4 
-    8. import 
-    9. function foo vs const foo = () => {} 가능하면 2번
+    8. import : 사용 (ES6)
+    9. arrow function : 사용
         - 안되는 경우 : 메서드, 프로토타입, 생성자, addEventListenerCallback
-    10. object curly bracing O
-    11. console statement O PR 할 때 알아서 잘 지워주세요
-    12. arrow functions return assign 비허용
-    13. react prop ordering : 필수 어차피 알아서 고쳐줌
-    14. react prop validation : not required
-    15. object-shorthand : OK
-    16. object destructuring : OK
+    10. object curly bracing : 사용
+    11. console statement : 제거
+    12. arrow functions return assign : 비허용
+    13. react prop ordering : 사용
+    14. react prop validation : 필수 아님
+    15. object-shorthand : 사용
+    16. object destructuring : 사용
 
-
-### 서기 (오늘 171) -> 34 -> 199 -> 182
 
 ## 내일 일정
 ### 기술공유
