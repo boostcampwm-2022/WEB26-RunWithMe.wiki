@@ -461,7 +461,7 @@ Header : Authorization: Bearer <accessToken>
 ```
 
 ### 모집 취소 API
-`delete /recuit/:id`
+`DELETE  /recuit/:id`
 HEADER : content-type application/json, Authorization: Bearer <accessToken>
 #### req
 ---
@@ -482,7 +482,7 @@ HEADER : content-type application/json, Authorization: Bearer <accessToken>
 ```
 
 ### 참여 취소 API
-`delete /recuit/:id/join`
+`DELETE /recuit/:id/join`
 HEADER : content-type application/json, Authorization: Bearer <accessToken>
 #### req
 ---
