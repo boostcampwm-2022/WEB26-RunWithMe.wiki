@@ -9,13 +9,17 @@
 ---
 ####res
 - 회원 가입 성공 시
-{
-    "statusCode": 201,
-}
+```json
+    {
+        "statusCode": 201,
+    }
+```
 - 회원 가입 실패 시
-{
-    "statusCode": 500,
-}
+```json
+    {
+        "statusCode": 500,
+    }
+```
 
 ### 모집 등록 API
 `POST /job/recruit`
@@ -34,13 +38,17 @@
 ---
 ####res
 - 모집 등록 성공 시
-{
-    "statusCode": 201,
-}
+```json
+    {
+        "statusCode": 201,
+    }
+```
 - 모집 등록 실패 시
-{
-    "statusCode": 500,
-}
+```json
+    {
+        "statusCode": 500,
+    }
+```
 ### 모집 취소 API
 `POST /job/recruit/cancel`
 ####req
@@ -59,13 +67,17 @@
 ---
 ####res
 - 모집 취소 성공 시
-{
-    "statusCode": 201,
-}
+```json
+    {
+        "statusCode": 201,
+    }
+```
 - 모집 취소 실패 시
-{
-    "statusCode": 500,
-}
+```json
+    {
+        "statusCode": 500,
+    }
+```
 
 ### 모집 참여 API
 `POST /job/recruit/join`
@@ -86,13 +98,17 @@
 ---
 ####res
 - 모집 참여 성공 시
-{
-    "statusCode": 201,
-}
+```json
+    {
+        "statusCode": 201,
+    }
+```
 - 모집 참여 실패 시
-{
-    "statusCode": 500,
-}
+```json
+    {
+        "statusCode": 500,
+    }
+```
 
 ### 모집 참여 취소 API
 `DELETE /job/recuit/:id/join`
@@ -112,10 +128,14 @@
 ---
 ####res
 - 모집 참여 취소 성공 시
-{
-    "statusCode": 201,
-}
+```json
+    {
+        "statusCode": 201,
+    }
+```
 - 모집 참여 취소 실패 시
-{
-    "statusCode": 500,
-}
+```json
+    {
+        "statusCode": 500,
+    }
+```
