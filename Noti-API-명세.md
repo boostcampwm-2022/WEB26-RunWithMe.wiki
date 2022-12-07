@@ -1,14 +1,14 @@
 ### 회원가입 API
 `POST /job/signup`
 
-####req
+#### req
 ```json
     {
         "userId":"아이디",
     }
 ```
 ---
-####res
+#### res
 - 회원 가입 성공 시
 ```json
     {
@@ -24,7 +24,7 @@
 
 ### 모집 등록 API
 `POST /job/recruit`
-####req
+#### req
 ```json
 {
     "recruitId": 2,
@@ -37,7 +37,7 @@
 }
 ```
 ---
-####res
+#### res
 - 모집 등록 성공 시
 ```json
     {
@@ -52,7 +52,7 @@
 ```
 ### 모집 취소 API
 `POST /job/recruit/cancel`
-####req
+#### req
 ```json
 {
     "userEmailList" : [{ "userId": "아이디", "userEmail": "asdfa@naver.com" }, ... ],
@@ -66,7 +66,7 @@
 }
 ```
 ---
-####res
+#### res
 - 모집 취소 성공 시
 ```json
     {
@@ -82,7 +82,7 @@
 
 ### 모집 참여 API
 `POST /job/recruit/join`
-####req
+#### req
 ```json
 {
     "recruitId": 2,
@@ -97,7 +97,7 @@
 }
 ```
 ---
-####res
+#### res
 - 모집 참여 성공 시
 ```json
     {
@@ -113,7 +113,7 @@
 
 ### 모집 참여 취소 API
 `DELETE /job/recuit/:id/join`
-####req
+#### req
 ```json
 {
     "userId": "아이디",
@@ -128,7 +128,7 @@
 }
 ```
 ---
-####res
+#### res
 - 모집 참여 취소 성공 시
 ```json
     {
