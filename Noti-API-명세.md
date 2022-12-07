@@ -54,7 +54,7 @@
 ####req
 ```json
 {
-    "userEmailList" : [{ userId: "아이디", userEmail: "asdfa@naver.com" }, ... ],
+    "userEmailList" : [{ "userId": "아이디", "userEmail": "asdfa@naver.com" }, ... ],
     "recruitId": 2,
     "title": "같이 달릴 사람 구합니다~",
     "hDong": {
@@ -125,6 +125,7 @@
     "startTime": "2022-11-21T08:55:33.171Z",
     "pathLength": 708,
 }
+```
 ---
 ####res
 - 모집 참여 취소 성공 시
