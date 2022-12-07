@@ -232,7 +232,7 @@
 }
 ```
 ### 모집 참여 API (참여 버튼 누르면 API)
-    
++ ........... `POST /recruit/:id/join` 로 나중에 변경할 가능성 농후
 `POST /recruit/join`
 HEADER : Authorization: Bearer <accessToken>
 #### req
@@ -291,8 +291,7 @@ HEADER : Authorization: Bearer <accessToken>
     "error": "Internal server error"
     "message": "요청에 실패하였습니다. 다시 시도해주세요"
 }
-```     
-    
+```       
 ### 코스 등록 API
 `POST /course`
 HEADER : content-type application/json, Authorization: Bearer <accessToken>
@@ -458,6 +457,49 @@ Header : Authorization: Bearer <accessToken>
     "status": 401,
     "error": "UnAuthorized",
     "message": "로그인이 필요한 서비스입니다" 
+}
+```
+
+-------------------------------
+### 모집 취소 API
+`delete /recuit/:id`
+HEADER : content-type application/json, Authorization: Bearer <accessToken>
+####req
+---
+####res
+- 모집 취소 요청 성공 시
+```json
+{
+    "statusCode": 200,
+}
+```
+- 모집 취소 요청 실패 시
+```json
+{
+    "statusCode": 500,
+    "error": "Internal server error"
+    "message": "요청에 실패하였습니다. 다시 시도해주세요"
+}
+```
+
+### 참여 취소 API
+`delete /recuit/:id/join`
+HEADER : content-type application/json, Authorization: Bearer <accessToken>
+####req
+---
+####res
+- 참여 취소 요청 성공 시
+```json
+{
+    "statusCode": 200,
+}
+```
+- 참여 취소 요청 실패 시
+```json
+{
+    "statusCode": 500,
+    "error": "Internal server error"
+    "message": "요청에 실패하였습니다. 다시 시도해주세요"
 }
 ```
                       
