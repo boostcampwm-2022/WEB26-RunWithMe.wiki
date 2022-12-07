@@ -29,8 +29,8 @@
 ```json
 {
     "recruitId": 2,
-    "userId": "June1010",
-    "userEmail": "tjrwns1010@naver.com",
+    "userId": "June1010", // 실제 유저 id
+    "userEmail": "tjrwns1010@naver.com", // 유저 이메일
     "title": "같이 달릴 사람 구합니다~",
     "hDong": {
                 "name": "잠실동",
