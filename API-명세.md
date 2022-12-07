@@ -460,13 +460,12 @@ Header : Authorization: Bearer <accessToken>
 }
 ```
 
--------------------------------
 ### 모집 취소 API
 `delete /recuit/:id`
 HEADER : content-type application/json, Authorization: Bearer <accessToken>
-####req
+#### req
 ---
-####res
+#### res
 - 모집 취소 요청 성공 시
 ```json
 {
@@ -485,9 +484,9 @@ HEADER : content-type application/json, Authorization: Bearer <accessToken>
 ### 참여 취소 API
 `delete /recuit/:id/join`
 HEADER : content-type application/json, Authorization: Bearer <accessToken>
-####req
+#### req
 ---
-####res
+#### res
 - 참여 취소 요청 성공 시
 ```json
 {
@@ -498,7 +497,7 @@ HEADER : content-type application/json, Authorization: Bearer <accessToken>
 ```json
 {
     "statusCode": 500,
-    "error": "Internal server error"
+    "error": "Internal server error",
     "message": "요청에 실패하였습니다. 다시 시도해주세요"
 }
 ```
