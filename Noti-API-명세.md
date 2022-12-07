@@ -4,7 +4,8 @@
 #### req
 ```json
     {
-        "userId":"아이디",
+        "userId": "아이디",
+        "userEmail": "abcd@naver.com"
     }
 ```
 ---
