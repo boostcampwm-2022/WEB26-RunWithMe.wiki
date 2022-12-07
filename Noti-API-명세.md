@@ -29,6 +29,8 @@
 ```json
 {
     "recruitId": 2,
+    "userId": "June1010",
+    "userEmail": "tjrwns1010@naver.com",
     "title": "같이 달릴 사람 구합니다~",
     "hDong": {
                 "name": "잠실동",
