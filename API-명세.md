@@ -232,7 +232,6 @@
 }
 ```
 ### 모집 참여 API (참여 버튼 누르면 API)
-+ ........... `POST /recruit/:id/join` 로 나중에 변경할 가능성 농후
 `POST /recruit/join`
 HEADER : Authorization: Bearer <accessToken>
 #### req
