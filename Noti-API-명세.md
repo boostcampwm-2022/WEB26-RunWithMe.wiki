@@ -38,10 +38,6 @@
 ```json
 {
     "recruitId": 2,
-    "user": {
-        "id": "June1010", 
-        "email": "tjrwns1010@naver.com"
-    },
     "author": {
         "id": "pushedrumex", 
         "email": "abcd1234@naver.com"
