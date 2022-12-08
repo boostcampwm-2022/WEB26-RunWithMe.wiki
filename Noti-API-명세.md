@@ -163,8 +163,10 @@
 #### req
 ```json
 {
-    "userId": "아이디",
-    "userEmail": "asdfa@naver.com",
+    "user": {
+        "email": "123123@naver.com",
+        "id": "pushedrumex"
+    },
     "recruitId": 2,
     "title": "같이 달릴 사람 구합니다~",
     "hDong": {
