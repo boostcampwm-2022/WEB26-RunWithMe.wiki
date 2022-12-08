@@ -61,6 +61,8 @@
     "password": "randowPW",
     "pace": 390,
     "hCode": "11000000",
+    "email": "tjrwns1010@naver.com",
+    "receiveEmail": true,
 }
 ```
 ---
