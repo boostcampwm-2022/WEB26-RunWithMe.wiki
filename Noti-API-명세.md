@@ -77,7 +77,7 @@
 #### req
 ```json
 {
-    recruitId": 2,
+    "recruitId": 2,
     "users" : [
         {
             "id": "아이디", 
@@ -131,7 +131,7 @@
     },
     "author": {
         "email": "june1010@naver.com",
-        'id": "June1010" 
+        "id": "June1010" 
     }
     "title": "같이 달릴 사람 구합니다~",
     "hDong": {
