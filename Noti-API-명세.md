@@ -163,11 +163,15 @@
 #### req
 ```json
 {
+    "recruitId": 2,
     "user": {
         "email": "123123@naver.com",
         "id": "pushedrumex"
     },
-    "recruitId": 2,
+    "author": {
+        "id": "pushedrumex", 
+        "email": "abcd1234@naver.com"
+    },
     "title": "같이 달릴 사람 구합니다~",
     "hDong": {
                 "name": "잠실동",
