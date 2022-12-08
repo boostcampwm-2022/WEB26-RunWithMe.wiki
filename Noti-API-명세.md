@@ -54,7 +54,7 @@
     }
 ```
 ### 모집 취소 API
-`POST /job/recruit/cancel`
+`POST /job/recruit/delete`
 #### req
 ```json
 {
@@ -84,7 +84,7 @@
 ```
 
 ### 모집 참여 API
-`POST /job/recruit/join`
+`POST /job/join`
 #### req
 ```json
 {
@@ -115,7 +115,7 @@
 ```
 
 ### 모집 참여 취소 API
-`DELETE /job/recuit/:id/join`
+`POST /job/join/delete`
 #### req
 ```json
 {
