@@ -105,6 +105,7 @@
     <li><a href="https://grape-wednesday-7ca.notion.site/Faker-Library-9cbb2eaeb1f3477891e1683d8d602f56">Faker Library</a></li>
     <li><a href="https://grape-wednesday-7ca.notion.site/CI-with-Github-Actions-6d8a5d874d354721abe7a8e388ea0c4d">CI 최적화하기</a></li>
     <li><a href="https://cgun.notion.site/cgun/React-Query-714d67ae4d2149dba63badf26194d23e">React-Query</a></li>
+    <li><a href="https://www.notion.so/0101-00010001/Message-Queue-6fa5433156544489ac78a666f2bf39eb">Message-Queue</a></li>
 </ul>
 
 <h3>📑 Document</h3>
