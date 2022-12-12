@@ -67,8 +67,8 @@
         <li><a href="https://www.notion.so/8545a2f81bb24ebf989d5ba338928667">Week1</a></li>
         <li><a href="https://www.notion.so/2-9dbda6401e434bd5a667babe3832071a">Week2</a></li>
         <li><a href="">Week3</a></li>
-        <li><a href="">Week4</a></li>
-        <li><a href="">Week5</a></li>
+        <li><a href="https://grape-wednesday-7ca.notion.site/4-242ffd8cae5c4067a443cbeaa6d95cbb">Week4</a></li>
+        <li><a href="https://grape-wednesday-7ca.notion.site/5-cc51c0cda5c94c8799018773d22a7836">Week5</a></li>
         <li><a href="">Week6</a></li>
     </ul>
 </details>
@@ -122,6 +122,6 @@
     <li><a href="https://wonjongoh.notion.site/Week3-20221124-3e1b99fa94ed4b1684147c22a9d39d04">week3</a></li>
     <li><a href="https://wonjongoh.notion.site/Week4-20221130-c993f00f34bd49f686c3fe572c693024
 ">week4</a></li>
-    <li><a href="">week5</a></li>
+    <li><a href="https://wonjongoh.notion.site/Week5-20221207-f556e54b32b94611b9f3bbe53bf14405">week5</a></li>
     <li><a href="">week6</a></li>
 </ul>
